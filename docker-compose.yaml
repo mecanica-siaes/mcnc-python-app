@@ -30,7 +30,7 @@ services:
       FOR_STORING_DATA: mysql
       VIA_CEP_BASE_URL: "https://viacep.com.br/ws/"
       SQLITE_URL: "sqlite+pysqlite:///:memory:"
-      MYSQL_HOST: db
+      MYSQL_HOST: mcnc-python-app-db-1
       MYSQL_PORT: "3306"
       MYSQL_USER: siae
       MYSQL_PASSWORD: siae
